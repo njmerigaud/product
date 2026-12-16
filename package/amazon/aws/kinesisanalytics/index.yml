@@ -11,7 +11,7 @@ vendorCode: amazon
 description: Amazon Kinesis Analytics
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-kinesisanalytics.svg
-url: https://docs.aws.amazon.com/kinesisanalytics/latest/apiv2/Welcome.html
+url: https://docs.aws.amazon.com/managed-flink/latest/apiv2/Welcome.html
 tags: []
 suiteId: bfa91d14-4436-5d41-815f-da7faa67ea6a
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095

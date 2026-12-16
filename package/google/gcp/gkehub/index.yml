@@ -8,7 +8,7 @@ code: gkehub
 status: active
 description: GKE Hub
 logo: https://cdn.auditmation.io/logos/google-gcp-gkehub.svg
-url: https://cloud.google.com/anthos
+url: https://docs.cloud.google.com/kubernetes-engine/fleet-management/docs
 vendorId: 6e0dcb34-f587-57ea-9940-ba654c962c56
 vendorCode: google
 parentType: suite

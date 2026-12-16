@@ -1,6 +1,6 @@
 # Amazon Augmented AI
 
-Product package for **Amazon Augmented AI** in the ZeroBias catalog. Amazon Augmented AI (Amazon A2I) is a service from Amazon Web Services (AWS) for adding human review to machine learning predictions. The A2I Runtime API starts and manages human review loops.
+Product package for **Amazon Augmented AI** in the ZeroBias catalog. Amazon Augmented AI (Amazon A2I) is a service from Amazon Web Services (AWS) for adding human review to machine learning predictions. It is no longer open to new customers; existing customers can continue to use it. The A2I Runtime API starts and manages human review loops.
 
 ## Key capabilities
 
@@ -9,7 +9,7 @@ Product package for **Amazon Augmented AI** in the ZeroBias catalog. Amazon Augm
 | Human review workflows | Defines workflows that send predictions to human reviewers. |
 | Built-in integrations | Works with Amazon Textract and Amazon Rekognition use cases. |
 | Custom workflows | Supports custom ML models and task types. |
-| Reviewer workforces | Uses a private workforce, vendors or Amazon Mechanical Turk. |
+| Reviewer workforces | Uses a private workforce or vendors. |
 
 ## Official resources
 

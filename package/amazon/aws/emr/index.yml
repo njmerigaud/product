@@ -6,7 +6,7 @@ created: '2024-06-18T19:24:02.872Z'
 updated: '2024-06-21T04:49:02.232Z'
 code: emr
 status: active
-description: AWS Elastic MapReduce (EMR)
+description: Amazon Elastic MapReduce (EMR)
 logo: https://cdn.auditmation.io/logos/amazon-aws-emr.svg
 url: https://aws.amazon.com/emr
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095

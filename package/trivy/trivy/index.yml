@@ -9,7 +9,7 @@ status: verified
 description: Trivy finds vulnerabilities (CVE) & misconfigurations (IaC) across code repositories, binary artifacts, container images, Kubernetes clusters, and more.
 aliases: []
 logo: https://cdn.auditmation.io/logos/trivy-trivy.svg
-url: https://trivy.dev/dev/
+url: https://trivy.dev/
 vendorId: e1854a34-7ff2-4e63-acdb-0949ffdccf4b
 vendorCode: trivy
 parentType: vendor

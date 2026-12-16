@@ -1,6 +1,6 @@
 # Tenable Vulnerability Management
 
-Product package for **Tenable Vulnerability Management** in the ZeroBias catalog. Tenable Vulnerability Management (formerly Tenable.io) is a cloud-based vulnerability management product from Tenable. It is part of the Tenable One platform.
+Product package for **Tenable Vulnerability Management** in the ZeroBias catalog. Tenable Vulnerability Management (formerly Tenable.io) is a cloud-based vulnerability management product from Tenable. It is part of the Tenable One platform, and Tenable now markets it as Tenable One Vulnerability Management.
 
 ## Key capabilities
 

@@ -1,7 +1,7 @@
 {
-  "version": "2.0.4",
-  "branch": "task/task-50",
-  "sourceHash": "7b1c8fde52912ca3736daefb847646dfe352a24f40979c95c4a2f68e01d7f0d1",
+  "version": "2.0.4-uat.0",
+  "branch": "task/task-43",
+  "sourceHash": "8bf0089ae1241309a94faf1155b8799f712606c9e6b325cbbf1480f44d97226d",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",

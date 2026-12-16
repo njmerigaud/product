@@ -1,22 +1,22 @@
 # Amazon Mechanical Turk
 
-Product package for **Amazon Mechanical Turk** in the ZeroBias catalog. Amazon Mechanical Turk (MTurk) is a crowdsourcing marketplace from Amazon. Requesters post tasks that workers complete online.
+Product package for **Amazon Mechanical Turk** in the ZeroBias catalog. Amazon Mechanical Turk (MTurk) was a crowdsourcing marketplace from Amazon, where requesters posted tasks that workers completed online. Amazon permanently closed it on September 30, 2026.
 
 ## Key capabilities
 
 | Capability | What it does |
 |---|---|
-| Human Intelligence Tasks | Posts tasks (HITs) for workers to complete. |
-| Qualifications | Restricts tasks to workers who meet qualifications. |
-| Review and payment | Reviews submitted work and pays workers. |
-| API access | Manages tasks through the MTurk API. |
+| Human Intelligence Tasks | Posted tasks (HITs) for workers to complete. |
+| Qualifications | Restricted tasks to workers who met qualifications. |
+| Review and payment | Reviewed submitted work and paid workers. |
+| API access | Managed tasks through the MTurk API. |
 
 ## Official resources
 
 | Resource | Link |
 |---|---|
 | Product page | https://www.mturk.com/ |
-| Documentation | https://www.mturk.com/get-started |
+| Closure FAQ | https://www.mturk.com/help |
 
 ## Package
 

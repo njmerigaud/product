@@ -1,6 +1,6 @@
 # AWS Security Hub
 
-Product package for **AWS Security Hub** in the ZeroBias catalog. AWS Security Hub is a security service from Amazon Web Services (AWS). It collects security findings from AWS services and partner tools and checks AWS resources against security best practices.
+Product package for **AWS Security Hub** in the ZeroBias catalog. AWS Security Hub is a security service from Amazon Web Services (AWS). It collects security findings from AWS services and partner tools and checks AWS resources against security best practices. AWS now calls the service with the security standards checks AWS Security Hub CSPM, and uses the AWS Security Hub name for a separate unified security service.
 
 ## Key capabilities
 

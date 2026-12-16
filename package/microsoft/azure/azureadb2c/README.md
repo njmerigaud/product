@@ -1,6 +1,6 @@
 # Azure Active Directory B2C
 
-Product package for **Azure Active Directory B2C** in the ZeroBias catalog. Azure Active Directory B2C (Azure AD B2C) is a Microsoft customer identity and access management service. It handles sign-up and sign-in for customer-facing apps.
+Product package for **Azure Active Directory B2C** in the ZeroBias catalog. Azure Active Directory B2C (Azure AD B2C) is a Microsoft customer identity and access management service. It handles sign-up and sign-in for customer-facing apps. It has not been available to new customers since May 1, 2025; existing customers can continue to use it.
 
 ## Key capabilities
 

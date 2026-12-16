@@ -6,7 +6,7 @@ created: '2024-06-18T19:21:00.886Z'
 updated: '2024-06-21T04:53:31.548Z'
 code: fortigate
 status: active
-description: Fortinet is the pioneer of secure networking, delivering flawless convergence that can scale to any location:\ remote office, branch, campus, data center and cloud. FortiGate is the heart of FortiOS Everywhere, providing deep visibility and security in a variety of form factors, including container firewalls, virtual firewalls, and appliances.
+description: 'Fortinet is the pioneer of secure networking, delivering flawless convergence that can scale to any location: remote office, branch, campus, data center and cloud. FortiGate is the heart of FortiOS Everywhere, providing deep visibility and security in a variety of form factors, including container firewalls, virtual firewalls, and appliances.'
 apiDocsUrl: https://docs.fortinet.com/document/fortiauthenticator/6.4.6/rest-api-solution-guide/920071/accessing-the-rest-api
 logo: https://cdn.auditmation.io/logos/fortinet-fortigate.svg
 url: https://www.fortinet.com/products/next-generation-firewall

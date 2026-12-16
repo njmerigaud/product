@@ -8,7 +8,7 @@ parentType: suite
 code: vpc
 status: verified
 vendorCode: amazon
-description: AWS Virtual Private Cloud (VPC)
+description: Amazon Virtual Private Cloud (VPC)
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-vpc.svg
 url: https://aws.amazon.com/vpc

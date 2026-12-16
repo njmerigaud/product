@@ -11,7 +11,7 @@ vendorCode: oasisopen
 description: >-
   CoSAI MCP Security provides a comprehensive threat analysis and security control framework for the Model Context Protocol (MCP), addressing security challenges in agentic AI systems that use MCP for tool integration.
 logo: https://cdn.auditmation.io/logos/oasisopen-cosai-mcp_security.png
-url: https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/model-context-protocol-security.md
+url: https://github.com/cosai-oasis/ws4-secure-design-agentic-systems/blob/main/whitepapers/model-context-protocol-security.md
 vendorId: 02e80f36-dfaf-4b67-9b49-b85545f1f4b9
 suiteId: d0657e0d-171a-454e-8170-13dd1e74f23c
 suiteCode: cosai

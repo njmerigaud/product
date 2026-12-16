@@ -1,6 +1,6 @@
 # Azure Cache for Redis
 
-Product package for **Azure Cache for Redis** in the ZeroBias catalog. Azure Cache for Redis is a managed in-memory data store from Microsoft Azure, based on Redis.
+Product package for **Azure Cache for Redis** in the ZeroBias catalog. Azure Cache for Redis is a managed in-memory data store from Microsoft Azure, based on Redis. It is closed to new customers. Microsoft retires the Enterprise tiers in March 2027 and the Basic, Standard and Premium tiers on September 30, 2028, and recommends Azure Managed Redis.
 
 ## Key capabilities
 

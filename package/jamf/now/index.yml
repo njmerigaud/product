@@ -10,7 +10,7 @@ status: verified
 vendorCode: jamf
 description: Jamf Now, formerly Bushel, is a cloud-based MDM solution for the iPad, iPhone and Mac devices in your workplace.
 logo: https://cdn.auditmation.io/logos/jamf-now.svg
-url: https://www.jamf.com/
+url: https://www.jamf.com/products/jamf-now/
 tags: []
 vendorId: 1444f533-6bc4-5e1c-9dfa-0c6c8832c22b
 factoryTypes:

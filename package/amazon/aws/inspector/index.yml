@@ -8,7 +8,7 @@ code: inspector
 status: active
 description: Amazon Inspector
 logo: https://cdn.auditmation.io/logos/amazon-aws-inspector.svg
-url: https://docs.aws.amazon.com/inspector/latest/APIReference/Welcome.html
+url: https://docs.aws.amazon.com/inspector/v2/APIReference/Welcome.html
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095
 vendorCode: amazon
 parentType: suite

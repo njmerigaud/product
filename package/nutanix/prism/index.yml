@@ -8,7 +8,7 @@ code: prism
 status: active
 description: Prism
 logo: https://cdn.auditmation.io/logos/nutanix-prism.svg
-url: https://www.nutanix.com/
+url: https://www.nutanix.com/products/prism
 vendorId: fcd4b792-4491-5080-8f28-3cbb3ba23c20
 vendorCode: nutanix
 parentType: vendor

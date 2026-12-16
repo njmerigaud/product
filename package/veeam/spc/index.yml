@@ -8,7 +8,7 @@ code: spc
 status: active
 description: Visibility and management of customer’s Veeam-powered workloads
 logo: https://cdn.auditmation.io/logos/veeam-spc.svg
-url: https://www.veeam.com/service-provider-availability-console.html?ad=questionnaire
+url: https://www.veeam.com/products/console
 vendorId: 6b70814a-77d3-54b4-bd9d-9fbcce69abdf
 vendorCode: veeam
 parentType: vendor

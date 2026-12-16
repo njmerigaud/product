@@ -10,7 +10,7 @@ status: verified
 vendorCode: jamf
 description: Manage and protect all your iPad, iPhone, Mac and Apple TV devices from anywhere
 logo: https://cdn.auditmation.io/logos/jamf-pro.svg
-url: https://www.jamf.com/
+url: https://www.jamf.com/products/jamf-pro/
 tags: []
 vendorId: 1444f533-6bc4-5e1c-9dfa-0c6c8832c22b
 factoryTypes:

@@ -10,7 +10,7 @@ status: verified
 vendorCode: jamf
 description: 'Jamf Connect: Streamline Mac authentication and identity management.Simplify the user experience while eliminating support challenges for IT.'
 logo: https://cdn.auditmation.io/logos/jamf-connect.svg
-url: https://www.jamf.com/
+url: https://www.jamf.com/products/jamf-connect/
 tags: []
 vendorId: 1444f533-6bc4-5e1c-9dfa-0c6c8832c22b
 factoryTypes:

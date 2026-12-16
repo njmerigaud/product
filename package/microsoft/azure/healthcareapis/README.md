@@ -8,7 +8,7 @@ Product package for **Azure Health Data Services** in the ZeroBias catalog. Azur
 |---|---|
 | FHIR service | Stores and exchanges clinical data with the FHIR standard. |
 | DICOM service | Stores and accesses medical imaging data. |
-| MedTech service | Ingests data from medical devices into FHIR. |
+| MedTech service | Ingests data from medical devices into FHIR. Deprecated since May 3, 2025. |
 | Security | Uses Microsoft Entra ID and Azure RBAC for access. |
 
 ## Official resources

@@ -1,6 +1,6 @@
 # Tenable Cloud Security
 
-Product package for **Tenable Cloud Security** in the ZeroBias catalog. Tenable Cloud Security is a cloud security product from Tenable. It combines cloud security posture management and vulnerability management for cloud environments.
+Product package for **Tenable Cloud Security** in the ZeroBias catalog. Tenable Cloud Security is a cloud security product from Tenable. It combines cloud security posture management and vulnerability management for cloud environments. Tenable now markets it as Tenable One Cloud Exposure.
 
 ## Key capabilities
 

@@ -12,7 +12,7 @@ description: BigQuery Data Transfer
 aliases: []
 suiteCode: gcp
 logo: https://cdn.auditmation.io/logos/google-gcp-bigquerytransfer.svg
-url: https://cloud.google.com/bigquery-transfer
+url: https://docs.cloud.google.com/bigquery/docs/dts-introduction
 tags: []
 suiteId: aa02feb3-63ad-5384-98ca-f4036a285555
 vendorId: 6e0dcb34-f587-57ea-9940-ba654c962c56

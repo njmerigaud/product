@@ -1,6 +1,6 @@
 # Azure Lab Services
 
-Product package for **Azure Lab Services** in the ZeroBias catalog. Azure Lab Services is a Microsoft Azure service for creating managed lab environments of virtual machines, used for classes, training and hackathons.
+Product package for **Azure Lab Services** in the ZeroBias catalog. Azure Lab Services is a Microsoft Azure service for creating managed lab environments of virtual machines, used for classes, training and hackathons. Microsoft has announced its retirement on June 28, 2027.
 
 ## Key capabilities
 

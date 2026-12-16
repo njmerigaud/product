@@ -8,7 +8,7 @@ code: sharepoint
 status: verified
 description: Microsoft SharePoint
 logo: https://cdn.auditmation.io/logos/microsoft-365-sharepoint.svg
-url: https://www.microsoft.com/en-us/microsoft-365/onedrive/online-cloud-storage
+url: https://www.microsoft.com/en-us/microsoft-365/sharepoint/collaboration
 vendorId: f6b6f862-3012-5f64-a523-4b1f28296829
 vendorCode: microsoft
 parentType: suite

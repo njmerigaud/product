@@ -8,7 +8,7 @@ code: nvd
 status: active
 description: The NVD is the U.S. government repository of standards based vulnerability management data represented using the Security Content Automation Protocol (SCAP). This data enables automation of vulnerability management, security measurement, and compliance. The NVD includes databases of security checklist references, security-related software flaws, product names, and impact metrics.
 logo: https://cdn.auditmation.io/logos/nist-nvd.svg
-url: https://nvd.nist.gov/general/news/api-20-announcements
+url: https://nvd.nist.gov/
 vendorId: 0743d445-a022-5959-b0f4-593f37247130
 vendorCode: nist
 parentType: vendor

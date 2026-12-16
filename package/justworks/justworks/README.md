@@ -15,6 +15,7 @@ Product package for **Justworks** in the ZeroBias catalog. Justworks is HR and p
 
 | Resource | Link |
 |---|---|
+| Product page | https://www.justworks.com/ |
 | Developer documentation | https://developer.justworks.com/ |
 
 ## Package

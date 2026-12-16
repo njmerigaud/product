@@ -1,6 +1,6 @@
 # Azure IoT Central
 
-Product package for **Azure IoT Central** in the ZeroBias catalog. Azure IoT Central is a managed IoT application platform from Microsoft Azure. It lets you connect, monitor and manage IoT devices without building the underlying cloud infrastructure.
+Product package for **Azure IoT Central** in the ZeroBias catalog. Azure IoT Central is a managed IoT application platform from Microsoft Azure. It lets you connect, monitor and manage IoT devices without building the underlying cloud infrastructure. New applications cannot be created since September 23, 2026, and existing applications work until September 20, 2029.
 
 ## Key capabilities
 

@@ -8,7 +8,7 @@ parentType: vendor
 code: sendgrid
 status: active
 vendorCode: twilio
-description: Twilio
+description: Email API and email marketing campaigns from Twilio
 logo: https://cdn.auditmation.io/logos/twilio-sendgrid.svg
 url: https://sendgrid.com/
 apiDocsUrl: https://docs.sendgrid.com/api-reference/how-to-use-the-sendgrid-v3-api/authentication

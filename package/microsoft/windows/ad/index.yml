@@ -7,7 +7,7 @@ vendorCode: microsoft
 description: Active Directory Domain Services
 suiteCode: windows
 logo: https://cdn.auditmation.io/logos/microsoft-windows-ad.svg
-url: https://azure.microsoft.com/en-us/services/active-directory
+url: https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview
 tags: []
 id: df20e9d5-29b8-566d-b24e-c28aa976390d
 suiteId: 6bef8389-9aa5-556e-9298-b76d83276eb8

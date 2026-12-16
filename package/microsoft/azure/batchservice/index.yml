@@ -11,7 +11,7 @@ vendorCode: microsoft
 description: BatchService
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-batchservice.svg
-url: https://docs.microsoft.com/bs-latn-ba/azure/batch/
+url: https://learn.microsoft.com/en-us/azure/batch/
 tags: []
 suiteId: 430ec569-6163-517d-93ea-658e4e92033c
 vendorId: f6b6f862-3012-5f64-a523-4b1f28296829

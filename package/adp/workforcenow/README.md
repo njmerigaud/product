@@ -1,6 +1,6 @@
 # ADP Workforce Now
 
-Product package for **ADP Workforce Now** in the ZeroBias catalog. ADP Workforce Now is a human capital management (HCM) platform from ADP. It combines HR, payroll, time, benefits and talent management for mid-sized and larger organizations.
+Product package for **ADP Workforce Now** in the ZeroBias catalog. ADP Workforce Now is a human capital management (HCM) platform from ADP. It combines HR, payroll, time, benefits and talent management for midsized businesses.
 
 ## Key capabilities
 
