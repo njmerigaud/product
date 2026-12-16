@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.0.5](https://github.com/zerobias-org/product/compare/365-sharepoint-v2.0.4...365-sharepoint-v2.0.5) (2026-12-16)
+
+### Bug Fixes
+
+* **product:** correct outdated READMEs and index.yml links and descriptions (task-43) ([#80](https://github.com/zerobias-org/product/pull/80)) ([3ced6f6](https://github.com/zerobias-org/product/commit/3ced6f6530d8b414b201b193b8fb0474ad46f9ae))
+
 ## [2.0.1](https://github.com/zerobias-org/product/compare/@zerobias-org/product-microsoft-365-sharepoint@2.0.1-rc.2...@zerobias-org/product-microsoft-365-sharepoint@2.0.1) (2025-10-15)
 
 **Note:** Version bump only for package @zerobias-org/product-microsoft-365-sharepoint
