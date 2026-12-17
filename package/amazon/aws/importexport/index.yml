@@ -8,7 +8,7 @@ parentType: suite
 code: importexport
 status: verified
 vendorCode: amazon
-description: AWS Import/Export
+description: Replaced by AWS Snowball. Moved data to and from AWS on storage devices that customers mailed in.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-importexport.svg
 url: https://awscli.amazonaws.com/v2/documentation/api/latest/reference/importexport/index.html#cli-aws-importexport

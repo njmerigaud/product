@@ -8,10 +8,10 @@ parentType: suite
 code: sms
 status: active
 vendorCode: amazon
-description: AWS Server Migration Service
+description: Discontinued on April 1, 2023, replaced by AWS Application Migration Service (now AWS Transform MGN). Moved servers to AWS.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-sms.svg
-url: https://docs.aws.amazon.com/server-migration-service/latest/APIReference/Welcome.html
+url: https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html
 tags: []
 suiteId: bfa91d14-4436-5d41-815f-da7faa67ea6a
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095

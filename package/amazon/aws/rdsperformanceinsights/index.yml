@@ -8,7 +8,7 @@ parentType: suite
 code: rdsperformanceinsights
 status: verified
 vendorCode: amazon
-description: Amazon RDS Performance Insights
+description: Replaced by Amazon CloudWatch Database Insights on July 31, 2026. Shows how busy an Amazon RDS or Amazon Aurora database is, and why.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-rdsperformanceinsights.svg
 url: https://docs.aws.amazon.com/performance-insights/latest/APIReference/Welcome.html

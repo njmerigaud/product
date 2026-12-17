@@ -8,7 +8,7 @@ parentType: suite
 code: migrationhubconfig
 status: verified
 vendorCode: amazon
-description: AWS Migration Hub Config
+description: Part of AWS Migration Hub, which has a retirement date of March 31, 2027. Sets the AWS Region where Migration Hub keeps its data.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-migrationhubconfig.svg
 url: https://docs.aws.amazon.com/migrationhub-home-region/latest/APIReference/Welcome.html

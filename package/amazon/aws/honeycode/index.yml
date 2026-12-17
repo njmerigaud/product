@@ -8,10 +8,10 @@ parentType: suite
 code: honeycode
 status: verified
 vendorCode: amazon
-description: Amazon Honeycode
+description: Discontinued on February 29, 2024. Built web and mobile apps without code.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-honeycode.svg
-url: https://docs.aws.amazon.com/honeycode/latest/APIReference/Welcome.html
+url: https://aws.amazon.com/blogs/aws/introducing-amazon-honeycode-build-web-mobile-apps-without-writing-code/
 tags: []
 suiteId: bfa91d14-4436-5d41-815f-da7faa67ea6a
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095

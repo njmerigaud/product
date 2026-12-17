@@ -2,6 +2,10 @@
 
 Product package for **AWS Directory Service** in the ZeroBias catalog. AWS Directory Service is a set of directory services from Amazon Web Services (AWS) that run Microsoft Active Directory in AWS or connect AWS to an existing Active Directory.
 
+## Catalog notes
+
+- Simple AD is closed to new customers. Customers who already use it keep all its functions.
+
 ## Key capabilities
 
 | Capability | What it does |

@@ -8,7 +8,7 @@ parentType: suite
 code: appmesh
 status: verified
 vendorCode: amazon
-description: AWS App Mesh
+description: Discontinued on September 30, 2026. Service mesh that monitored and controlled traffic between services.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-appmesh.svg
 url: https://docs.aws.amazon.com/app-mesh/latest/APIReference/Welcome.html

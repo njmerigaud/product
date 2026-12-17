@@ -8,7 +8,7 @@ parentType: suite
 code: mechanicalturk
 status: verified
 vendorCode: amazon
-description: Amazon Mechanical Turk
+description: Discontinued in September 2026. Marketplace where people completed small online tasks for pay.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-mechanicalturk.svg
 url: https://www.mturk.com/

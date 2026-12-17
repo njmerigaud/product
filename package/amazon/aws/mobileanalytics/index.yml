@@ -8,7 +8,7 @@ parentType: suite
 code: mobileanalytics
 status: verified
 vendorCode: amazon
-description: Amazon Mobile Analytics
+description: Discontinued on April 30, 2018. Collected usage data from mobile apps. Its features moved to Amazon Pinpoint, which has also closed.
 aliases: []
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-mobileanalytics.svg

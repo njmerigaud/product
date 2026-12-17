@@ -8,11 +8,11 @@ parentType: suite
 code: elastictranscoder
 status: active
 vendorCode: amazon
-description: Amazon Elastic Transcoder
+description: Discontinued on November 13, 2025, replaced by AWS Elemental MediaConvert. Converted media files stored in Amazon S3.
 aliases: []
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-elastictranscoder.svg
-url: https://docs.aws.amazon.com/elastictranscoder/latest/developerguide/introduction.html
+url: https://aws.amazon.com/blogs/media/how-to-migrate-workflows-from-amazon-elastic-transcoder-to-aws-elemental-mediaconvert/
 tags: []
 suiteId: bfa91d14-4436-5d41-815f-da7faa67ea6a
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095

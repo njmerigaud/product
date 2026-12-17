@@ -8,7 +8,7 @@ parentType: suite
 code: pinpoint
 status: verified
 vendorCode: amazon
-description: Amazon Pinpoint
+description: Discontinued on October 30, 2026. Sent customer messages and campaigns. Its SMS, voice and push APIs continue as AWS End User Messaging.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-pinpoint.svg
 url: https://docs.aws.amazon.com/pinpoint/latest/apireference/welcome.html

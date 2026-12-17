@@ -2,6 +2,10 @@
 
 Product package for **AWS Application Migration Service** in the ZeroBias catalog. AWS Application Migration Service (AWS MGN) is a service from Amazon Web Services (AWS) for lift-and-shift migration of servers and applications to AWS.
 
+## Catalog notes
+
+- AWS now calls this service AWS Transform MGN.
+
 ## Key capabilities
 
 | Capability | What it does |
