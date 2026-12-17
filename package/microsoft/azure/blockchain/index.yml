@@ -8,10 +8,10 @@ parentType: suite
 code: blockchain
 status: verified
 vendorCode: microsoft
-description: Blockchain
+description: Discontinued on September 10, 2021. Ran managed blockchain networks based on the Quorum ledger.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-blockchain.svg
-url: https://docs.microsoft.com/en-us/azure/blockchain/
+url: https://azure.microsoft.com/en-us/updates?id=action-required-migrate-your-azure-blockchain-service-data-by-10-september-2021
 tags: []
 suiteId: 430ec569-6163-517d-93ea-658e4e92033c
 vendorId: f6b6f862-3012-5f64-a523-4b1f28296829
