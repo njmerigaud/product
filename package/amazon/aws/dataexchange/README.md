@@ -2,6 +2,11 @@
 
 Product package for **AWS Data Exchange** in the ZeroBias catalog. AWS Data Exchange is a service from Amazon Web Services (AWS) for finding, subscribing to and using third-party data in the cloud.
 
+## Catalog notes
+
+- AWS's end-of-support date is February 28, 2028. The service accepts no new subscribers from January 15, 2027.
+- AWS suggests Data as a Service (DaaS) on AWS Marketplace.
+
 ## Key capabilities
 
 | Capability | What it does |
