@@ -2,6 +2,10 @@
 
 Product package for **Amazon WorkMail** in the ZeroBias catalog. Amazon WorkMail is a managed business email and calendar service from Amazon Web Services (AWS).
 
+## Catalog notes
+
+- AWS's end-of-support date is March 31, 2027. The service has been closed to new customers since April 30, 2026.
+
 ## Key capabilities
 
 | Capability | What it does |
