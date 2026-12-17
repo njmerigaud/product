@@ -8,10 +8,10 @@ parentType: suite
 code: robomaker
 status: verified
 vendorCode: amazon
-description: AWS RoboMaker
+description: Discontinued on September 10, 2025. Ran robotics simulations in the cloud.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-robomaker.svg
-url: https://docs.aws.amazon.com/robomaker/latest/dg/what-is-robomaker.html
+url: https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html
 tags: []
 suiteId: bfa91d14-4436-5d41-815f-da7faa67ea6a
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095
