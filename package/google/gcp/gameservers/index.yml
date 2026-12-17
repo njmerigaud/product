@@ -8,7 +8,7 @@ parentType: suite
 code: gameservers
 status: verified
 vendorCode: google
-description: Game Services
+description: Discontinued. Managed game servers in several Kubernetes clusters and regions.
 aliases: []
 suiteCode: gcp
 logo: https://cdn.auditmation.io/logos/google-gcp-gameservers.svg
