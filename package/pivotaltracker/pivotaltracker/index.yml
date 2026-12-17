@@ -8,9 +8,9 @@ parentType: vendor
 code: pivotaltracker
 status: verified
 vendorCode: pivotaltracker
-description: Proven project management for successful teams
+description: Discontinued on April 30, 2025. Agile project management tool for software teams.
 logo: https://cdn.auditmation.io/logos/pivotaltracker-pivotaltracker.svg
-url: https://www.pivotaltracker.com/
+url: https://web.archive.org/web/20250307180017/https://www.pivotaltracker.com/blog/2024-09-18-end-of-life
 apiDocsUrl: https://www.pivotaltracker.com/help/api/rest/v5#top
 vendorId: 23c15ef5-0982-5a18-a667-5281e56cc427
 tags: []

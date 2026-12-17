@@ -8,7 +8,7 @@ parentType: suite
 code: mapscreator
 status: verified
 vendorCode: microsoft
-description: MapsCreator
+description: Discontinued on September 30, 2025. Part of Azure Maps that made private indoor maps from facility drawings.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-mapscreator.svg
 url: https://docs.microsoft.com/en-us/azure/azure-maps/how-to-manage-creator

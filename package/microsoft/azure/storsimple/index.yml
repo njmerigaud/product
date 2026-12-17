@@ -8,7 +8,7 @@ parentType: suite
 code: storsimple
 status: verified
 vendorCode: microsoft
-description: StorSimple
+description: Discontinued on December 31, 2022. Storage devices that moved older data to Azure.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-storsimple.svg
 url: https://docs.microsoft.com/en-us/azure/storsimple/

@@ -8,9 +8,9 @@ parentType: vendor
 code: 3par
 status: verified
 vendorCode: hpe
-description: HPE 3Par StoreServ
+description: No longer sold, replaced by HPE Alletra. Enterprise storage arrays (HPE 3PAR StoreServ).
 logo: https://cdn.auditmation.io/logos/hpe-3par.svg
-url: https://www.hpe.com/us/en/storage/3par.html
+url: https://www.hpe.com/us/en/products/storage.html
 tags: []
 vendorId: c79be28e-5767-53a4-a088-046c1b96ac39
 factoryTypes:

@@ -8,7 +8,7 @@ parentType: suite
 code: azureadb2c
 status: verified
 vendorCode: microsoft
-description: AzureAdB2C
+description: Closed to new customers since May 1, 2025. Sign-up and sign-in service for customer-facing apps.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-azureadb2c.svg
 url: https://docs.microsoft.com/en-us/azure/active-directory-b2c/

@@ -8,7 +8,7 @@ parentType: suite
 code: speakerrecognition
 status: verified
 vendorCode: microsoft
-description: SpeakerRecognition
+description: Discontinued on September 30, 2025. Recognized people by their voice.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-speakerrecognition.svg
 url: https://docs.microsoft.com/en-us/azure/cognitive-services/speech-service/speaker-recognition-overview

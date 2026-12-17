@@ -8,7 +8,7 @@ parentType: suite
 code: internetanalyzer
 status: verified
 vendorCode: microsoft
-description: InternetAnalyzer
+description: Discontinued on March 15, 2024. Tested how network changes would affect the speed that users saw.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-internetanalyzer.svg
 url: https://docs.microsoft.com/en-us/azure/internet-analyzer/

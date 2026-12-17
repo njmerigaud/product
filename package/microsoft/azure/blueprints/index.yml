@@ -8,7 +8,7 @@ parentType: suite
 code: blueprints
 status: verified
 vendorCode: microsoft
-description: Blueprints
+description: Retirement date January 31, 2027, replaced by Deployment Stacks and Template Specs. Applies the same resources and policies to many subscriptions.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-blueprints.svg
 url: https://docs.microsoft.com/en-us/azure/governance/blueprints/

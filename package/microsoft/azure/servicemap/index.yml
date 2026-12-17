@@ -8,7 +8,7 @@ parentType: suite
 code: servicemap
 status: verified
 vendorCode: microsoft
-description: ServiceMap
+description: Discontinued on September 30, 2025, replaced by VM insights in Azure Monitor. Mapped the connections between servers and applications.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-servicemap.svg
 url: https://docs.microsoft.com/en-us/azure/azure-monitor/vm/service-map

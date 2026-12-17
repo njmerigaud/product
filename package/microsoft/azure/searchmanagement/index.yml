@@ -8,7 +8,7 @@ parentType: suite
 code: searchmanagement
 status: verified
 vendorCode: microsoft
-description: SearchManagement
+description: Part of Azure AI Search. API that creates and configures search services.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-searchmanagement.svg
 url: https://docs.microsoft.com/en-us/rest/api/searchmanagement/

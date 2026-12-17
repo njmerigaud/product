@@ -8,7 +8,7 @@ parentType: suite
 code: cognitiveservicesluis
 status: verified
 vendorCode: microsoft
-description: CognitiveServicesLuis
+description: Discontinued on March 31, 2026, replaced by conversational language understanding in Azure Language. Worked out what a person wanted from a sentence.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-cognitiveservicesluis.svg
 url: https://docs.microsoft.com/en-us/azure/cognitive-services/luis/

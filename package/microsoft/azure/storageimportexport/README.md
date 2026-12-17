@@ -2,6 +2,10 @@
 
 Product package for **Azure Import/Export** in the ZeroBias catalog. The Azure Import/Export service from Microsoft Azure transfers large amounts of data to and from Azure Storage by shipping disk drives to an Azure datacenter.
 
+## Catalog notes
+
+- Import and export jobs are now part of the Azure Data Box resource. Microsoft's API reference gives February 28, 2023 as the retirement date of the separate Import/Export API, which this entry covers.
+
 ## Key capabilities
 
 | Capability | What it does |

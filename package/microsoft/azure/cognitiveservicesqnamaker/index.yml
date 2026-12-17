@@ -8,7 +8,7 @@ parentType: suite
 code: cognitiveservicesqnamaker
 status: verified
 vendorCode: microsoft
-description: CognitiveServicesQnAMaker
+description: Discontinued on October 31, 2025, replaced by custom question answering in Azure Language. Answered questions from a prepared set of answers.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-cognitiveservicesqnamaker.svg
 url: https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/

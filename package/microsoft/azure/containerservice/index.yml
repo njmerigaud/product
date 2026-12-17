@@ -8,7 +8,7 @@ parentType: suite
 code: containerservice
 status: verified
 vendorCode: microsoft
-description: ContainerService
+description: Discontinued on January 31, 2020, replaced by Azure Kubernetes Service (AKS). Created and managed container clusters.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-containerservice.svg
 url: https://docs.microsoft.com/en-us/azure/containers/
