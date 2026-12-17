@@ -8,7 +8,7 @@ parentType: suite
 code: mariadb
 status: verified
 vendorCode: microsoft
-description: MariaDb
+description: Discontinued on September 19, 2025, replaced by Azure Database for MySQL. Ran managed MariaDB servers.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-mariadb.svg
 url: https://docs.microsoft.com/en-us/azure/mariadb/
