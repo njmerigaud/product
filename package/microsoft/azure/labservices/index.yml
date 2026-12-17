@@ -8,7 +8,7 @@ parentType: suite
 code: labservices
 status: verified
 vendorCode: microsoft
-description: LabServices
+description: Retirement date June 28, 2027. Managed labs of virtual machines for classes, training and hackathons.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-labservices.svg
 url: https://docs.microsoft.com/en-us/azure/lab-services/
