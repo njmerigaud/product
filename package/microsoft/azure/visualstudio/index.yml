@@ -8,10 +8,10 @@ parentType: suite
 code: visualstudio
 status: verified
 vendorCode: microsoft
-description: VisualStudio
+description: Azure DevOps, formerly Visual Studio Team Services. API that creates and manages Azure DevOps organizations, projects and extensions.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-visualstudio.svg
-url: https://docs.microsoft.com/en-us/visualstudio/windows/?view=vs-2019
+url: https://learn.microsoft.com/en-us/azure/devops/
 tags: []
 suiteId: 430ec569-6163-517d-93ea-658e4e92033c
 vendorId: f6b6f862-3012-5f64-a523-4b1f28296829
