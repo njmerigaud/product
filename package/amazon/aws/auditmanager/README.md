@@ -2,6 +2,10 @@
 
 Product package for **AWS Audit Manager** in the ZeroBias catalog. AWS Audit Manager is a service from Amazon Web Services (AWS) that continuously audits AWS usage to help assess risk and compliance with regulations and industry standards.
 
+## Catalog notes
+
+- The service has been closed to new customers since April 30, 2026. Accounts that already use it can continue, in the Regions where it is set up.
+
 ## Key capabilities
 
 | Capability | What it does |

@@ -8,7 +8,7 @@ parentType: suite
 code: augmentedairuntime
 status: verified
 vendorCode: amazon
-description: Amazon Augmented AI Runtime
+description: Closed to new customers. Adds human review to machine learning predictions.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-augmentedairuntime.svg
 url: https://docs.aws.amazon.com/augmented-ai/2019-11-07/APIReference/Welcome.html

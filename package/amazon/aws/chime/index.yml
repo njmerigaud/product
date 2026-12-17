@@ -8,7 +8,7 @@ parentType: suite
 code: chime
 status: verified
 vendorCode: amazon
-description: Amazon Chime
+description: Discontinued on February 20, 2026. Online meetings, chat and business calls. The Amazon Chime SDK is still available.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-chime.svg
 url: https://docs.aws.amazon.com/chime/latest/APIReference/Welcome.html

@@ -8,7 +8,7 @@ parentType: suite
 code: snowball
 status: verified
 vendorCode: amazon
-description: AWS Snowball
+description: Closed to new customers. AWS's end-of-support date for commercial Regions is December 31, 2026. Devices for moving data to and from AWS.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-snowball.svg
 url: https://docs.aws.amazon.com/snowball/latest/api-reference/api-reference.html

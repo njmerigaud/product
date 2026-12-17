@@ -8,7 +8,7 @@ parentType: suite
 code: datacatalog
 status: verified
 vendorCode: google
-description: Data Catalog
+description: Discontinued on January 30, 2026, replaced by Knowledge Catalog. Found, described and tagged an organization's data.
 aliases: []
 suiteCode: gcp
 logo: https://cdn.auditmation.io/logos/google-gcp-datacatalog.svg

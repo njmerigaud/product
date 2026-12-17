@@ -8,7 +8,7 @@ parentType: suite
 code: prediction
 status: verified
 vendorCode: google
-description: Cloud Machine Learning Engine
+description: Discontinued on January 31, 2025, replaced by Vertex AI (now part of the Gemini platform). Trained and hosted machine learning models.
 aliases: []
 suiteCode: gcp
 logo: https://cdn.auditmation.io/logos/google-gcp-prediction.svg

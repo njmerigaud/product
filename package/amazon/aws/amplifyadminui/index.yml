@@ -8,7 +8,7 @@ parentType: suite
 code: amplifyadminui
 status: verified
 vendorCode: amazon
-description: AWS Amplify Admin UI
+description: Part of AWS Amplify, now called Amplify Studio. Visual tool for setting up and managing the backend of an app.
 aliases: []
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-amplifyadminui.svg

@@ -8,7 +8,7 @@ parentType: suite
 code: machinelearning
 status: verified
 vendorCode: amazon
-description: Amazon Machine Learning
+description: Closed to new users and no longer updated, replaced by Amazon SageMaker AI. Builds machine learning models and predictions.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-machinelearning.svg
 url: https://docs.aws.amazon.com/machine-learning/latest/APIReference/Welcome.html

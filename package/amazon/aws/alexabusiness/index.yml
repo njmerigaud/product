@@ -8,11 +8,11 @@ parentType: suite
 code: alexabusiness
 status: verified
 vendorCode: amazon
-description: Alexa For Business
+description: Discontinued. Managed Alexa voice assistants in workplaces, such as those in meeting rooms.
 aliases: []
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-alexabusiness.svg
-url: https://docs.aws.amazon.com/a4b/latest/APIReference/Welcome.html
+url: https://aws.amazon.com/blogs/aws/launch-announcing-alexa-for-business-using-amazon-alexas-voice-enabled-devices-for-workplaces/
 tags: []
 suiteId: bfa91d14-4436-5d41-815f-da7faa67ea6a
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095

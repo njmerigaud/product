@@ -8,10 +8,10 @@ parentType: suite
 code: elasticinference
 status: verified
 vendorCode: amazon
-description: Amazon Elastic Inference
+description: Discontinued. Attached GPU-powered acceleration to Amazon EC2, Amazon SageMaker and Amazon ECS to run deep learning models.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-elasticinference.svg
-url: https://awscli.amazonaws.com/v2/documentation/api/latest/reference/elastic-inference/index.html#cli-aws-elastic-inference
+url: https://aws.amazon.com/blogs/aws/amazon-elastic-inference-gpu-powered-deep-learning-inference-acceleration/
 tags: []
 suiteId: bfa91d14-4436-5d41-815f-da7faa67ea6a
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095

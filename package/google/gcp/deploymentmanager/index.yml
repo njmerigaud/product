@@ -8,7 +8,7 @@ parentType: suite
 code: deploymentmanager
 status: verified
 vendorCode: google
-description: Cloud Deployment Manager
+description: No longer supported since March 31, 2026, replaced by Infrastructure Manager. Creates Google Cloud resources from configuration files.
 suiteCode: gcp
 logo: https://cdn.auditmation.io/logos/google-gcp-deploymentmanager.svg
 url: https://cloud.google.com/deployment-manager
