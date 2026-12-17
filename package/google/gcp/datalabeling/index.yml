@@ -8,11 +8,11 @@ parentType: suite
 code: datalabeling
 status: verified
 vendorCode: google
-description: Data Labeling
+description: Discontinued on January 31, 2025. Had people label data for training machine learning models.
 aliases: []
 suiteCode: gcp
 logo: https://cdn.auditmation.io/logos/google-gcp-datalabeling.svg
-url: https://cloud.google.com/ai-platform/data-labeling
+url: https://docs.cloud.google.com/vertex-ai/docs/deprecations
 tags: []
 suiteId: aa02feb3-63ad-5384-98ca-f4036a285555
 vendorId: 6e0dcb34-f587-57ea-9940-ba654c962c56
