@@ -8,7 +8,7 @@ code: rest
 status: active
 description: REST
 logo: https://cdn.auditmation.io/logos/auditmation-generic-rest.svg
-url: https://auditmation.io/
+url: https://zerobias.com/
 vendorId: f3f8d442-1711-55a0-9229-42c36d634df5
 vendorCode: auditmation
 parentType: suite
