@@ -8,10 +8,10 @@ parentType: suite
 code: lookoutequipment
 status: verified
 vendorCode: amazon
-description: Amazon Lookout for Equipment
+description: Discontinued on October 7, 2026. Detected abnormal behavior in industrial equipment from sensor data.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-lookoutequipment.svg
-url: https://docs.aws.amazon.com/lookout-for-equipment/latest/ug/what-is.html
+url: https://aws.amazon.com/blogs/machine-learning/preserve-access-and-explore-alternatives-for-amazon-lookout-for-equipment/
 tags: []
 suiteId: bfa91d14-4436-5d41-815f-da7faa67ea6a
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095
