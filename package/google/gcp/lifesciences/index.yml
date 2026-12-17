@@ -8,11 +8,11 @@ parentType: suite
 code: lifesciences
 status: verified
 vendorCode: google
-description: Cloud Life Sciences
+description: Discontinued on July 8, 2025, replaced by Batch. Processed life sciences data, such as genomics data.
 aliases: []
 suiteCode: gcp
 logo: https://cdn.auditmation.io/logos/google-gcp-lifesciences.svg
-url: https://cloud.google.com/life-sciences
+url: https://cloud.google.com/batch
 tags: []
 suiteId: aa02feb3-63ad-5384-98ca-f4036a285555
 vendorId: 6e0dcb34-f587-57ea-9940-ba654c962c56
