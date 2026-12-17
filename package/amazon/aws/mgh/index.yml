@@ -8,7 +8,7 @@ parentType: suite
 code: mgh
 status: verified
 vendorCode: amazon
-description: AWS Migration Hub
+description: Closed to new customers, with a retirement date of March 31, 2027, replaced by AWS Transform. Follows migrations to AWS in one place.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-mgh.svg
 url: https://docs.aws.amazon.com/migrationhub/latest/ug/whatishub.html
