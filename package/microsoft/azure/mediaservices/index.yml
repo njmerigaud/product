@@ -8,7 +8,7 @@ parentType: suite
 code: mediaservices
 status: verified
 vendorCode: microsoft
-description: MediaServices
+description: Discontinued on June 30, 2024. Converted, protected and streamed video.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-mediaservices.svg
 url: https://docs.microsoft.com/en-us/azure/media-services/
