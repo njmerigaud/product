@@ -8,7 +8,7 @@ parentType: vendor
 code: nutanix
 status: verified
 vendorCode: nutanix
-description: Nutanix
+description: Nutanix AOS, which joins the storage of many servers into one system, and AHV, the hypervisor that runs virtual machines on it.
 logo: https://cdn.auditmation.io/logos/nutanix-nutanix.svg
 url: https://www.nutanix.com/
 tags: []
