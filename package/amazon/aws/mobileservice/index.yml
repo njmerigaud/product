@@ -8,7 +8,7 @@ parentType: suite
 code: mobileservice
 status: verified
 vendorCode: amazon
-description: AWS Mobile Service
+description: Discontinued in October 2021, replaced by AWS Amplify. Set up AWS services for mobile and web apps.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-mobileservice.svg
 url: https://docs.aws.amazon.com/aws-mobile/latest/developerguide/what-is-aws-mobile.html
