@@ -8,7 +8,7 @@ parentType: suite
 code: deploymentmanager
 status: verified
 vendorCode: microsoft
-description: DeploymentManager
+description: No longer offered. Preview feature for releasing a service to many Azure regions in stages.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-deploymentmanager.svg
 url: https://docs.microsoft.com/en-us/archive/msdn-magazine/2019/august/azure-devops-introducing-azure-deployment-manager
