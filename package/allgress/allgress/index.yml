@@ -8,7 +8,7 @@ parentType: vendor
 code: allgress
 status: active
 vendorCode: allgress
-description: Full featured GRC without the cost and complexity.
+description: Allgress governance, risk and compliance (GRC) platform. Manages security compliance, risks and vendor assessments.
 aliases:
   - GRC
 logo: https://cdn.auditmation.io/logos/allgress-allgress.svg

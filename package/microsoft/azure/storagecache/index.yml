@@ -8,7 +8,7 @@ parentType: suite
 code: storagecache
 status: verified
 vendorCode: microsoft
-description: Storagecache
+description: Discontinued on September 30, 2025. Azure HPC Cache, which sped up access to files for large computing jobs.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-storagecache.svg
 url: https://docs.microsoft.com/en-us/rest/api/storagecache/

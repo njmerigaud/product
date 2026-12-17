@@ -28,6 +28,7 @@
   "zerobias": {
     "dataloader-version": "5.0.25",
     "import-artifact": "product",
-    "package": "w3geekery.smemart"
+    "package": "w3geekery.smemart",
+    "documentation": "README.md"
   }
 }

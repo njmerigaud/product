@@ -8,7 +8,7 @@ parentType: suite
 code: powerbiworkspacecollections
 status: verified
 vendorCode: microsoft
-description: PowerBiWorkspaceCollections
+description: Discontinued on June 30, 2018, replaced by Power BI Embedded. Showed Power BI reports inside other apps.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-powerbiworkspacecollections.svg
 url: https://docs.microsoft.com/en-us/rest/api/power-bi-workspace-collections/

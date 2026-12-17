@@ -8,9 +8,9 @@ parentType: vendor
 code: freshworks
 status: verified
 vendorCode: freshworks
-description: The smart HR software for growing businesses.Modernize your HR. Manage your hiring, onboarding, time-off, employee data, and HR workflows in one place.
+description: Platform of customer service, IT service and sales software, including Freshdesk and Freshservice.
 logo: https://cdn.auditmation.io/logos/freshworks-freshworks.svg
-url: https://www.freshworks.com/hrms/
+url: https://www.freshworks.com/
 apiDocsUrl: https://developers.freshworks.com/crm/api/
 tags: []
 vendorId: 1558e250-0a63-5969-bb24-6cf34961f3cf

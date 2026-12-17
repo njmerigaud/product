@@ -8,7 +8,7 @@ parentType: suite
 code: iotcentral
 status: verified
 vendorCode: microsoft
-description: IoTCentral
+description: Closed to new applications since September 23, 2026. Existing ones work until September 20, 2029. Managed platform for connecting and managing IoT devices.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-iotcentral.svg
 url: https://docs.microsoft.com/en-us/azure/iot-central/

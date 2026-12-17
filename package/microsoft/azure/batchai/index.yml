@@ -8,7 +8,7 @@ parentType: suite
 code: batchai
 status: verified
 vendorCode: microsoft
-description: BatchAi
+description: Discontinued on March 31, 2019, replaced by Azure Machine Learning. Trained machine learning models on clusters of virtual machines.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-batchai.svg
 url: https://docs.microsoft.com/en-us/rest/api/batchai/

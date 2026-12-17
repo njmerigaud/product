@@ -6,10 +6,10 @@ created: '2025-03-04T21:36:36.611Z'
 updated: '2025-03-07T16:06:04.163Z'
 code: terrascan
 status: verified
-description: Detect compliance and security violations across Infrastructure as Code (IaC) to mitigate risk before provisioning cloud native infrastructure.
+description: No longer maintained since November 20, 2025. Open-source tool that scans infrastructure as code for security and compliance problems.
 aliases: []
 logo: https://cdn.auditmation.io/logos/tenable-terrascan.png
-url: https://docs.tenable.com/nessus/Content/Terrascan.htm
+url: https://github.com/tenable/terrascan
 vendorId: b318236c-f517-50cc-befd-2f2811a5f715
 vendorCode: tenable
 parentType: vendor

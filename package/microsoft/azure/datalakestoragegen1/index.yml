@@ -8,7 +8,7 @@ parentType: suite
 code: datalakestoragegen1
 status: verified
 vendorCode: microsoft
-description: DataLakeStorageGen1
+description: Discontinued on February 29, 2024, replaced by Azure Data Lake Storage Gen2. Stored large amounts of data for analysis with Hadoop tools.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-datalakestoragegen1.svg
 url: https://docs.microsoft.com/en-us/azure/data-lake-store/

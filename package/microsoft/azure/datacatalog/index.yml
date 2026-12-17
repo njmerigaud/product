@@ -8,7 +8,7 @@ parentType: suite
 code: datacatalog
 status: verified
 vendorCode: microsoft
-description: DataCatalog
+description: Discontinued on May 15, 2024, replaced by Microsoft Purview. Registered, described and found an organization's data sources.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-datacatalog.svg
 url: https://docs.microsoft.com/en-us/azure/data-catalog/
