@@ -8,7 +8,7 @@ parentType: suite
 code: iot
 status: verified
 vendorCode: google
-description: Cloud Iot
+description: Discontinued on August 16, 2023. Connected and managed IoT devices and collected their data.
 aliases: []
 suiteCode: gcp
 logo: https://cdn.auditmation.io/logos/google-gcp-iot.svg
