@@ -8,7 +8,7 @@ parentType: suite
 code: datalakeanalytics
 status: verified
 vendorCode: microsoft
-description: DataLakeAnalytics
+description: Discontinued on February 29, 2024, replaced by Azure Synapse Analytics. Ran analytics jobs on large amounts of data.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-datalakeanalytics.svg
 url: https://docs.microsoft.com/en-us/azure/data-lake-analytics/
