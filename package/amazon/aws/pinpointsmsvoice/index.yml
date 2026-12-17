@@ -8,7 +8,7 @@ parentType: suite
 code: pinpointsmsvoice
 status: verified
 vendorCode: amazon
-description: Amazon Pinpoint SMS and Voice
+description: Now part of AWS End User Messaging. API for sending voice messages and following what happens to them.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-pinpointsmsvoice.svg
 url: https://docs.aws.amazon.com/pinpoint-sms-voice/latest/APIReference/welcome.html
