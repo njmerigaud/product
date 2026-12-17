@@ -1,7 +1,7 @@
 {
-  "version": "2.0.3",
-  "branch": "build/npmrc-canonical",
-  "sourceHash": "e4c0a8c11cf7b89ae902831568e25ebee1acf308aa7d4d2d2d2d41283fce6eda",
+  "version": "2.0.3-uat.0",
+  "branch": "task/task-51",
+  "sourceHash": "b716646c7a0d41723fbf95eb0d1869bd37ac29eb3eff2a4853e29b9e23f557b4",
   "testHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
   "tasks": {
     "validate": "passed",
@@ -11,7 +11,8 @@
     "testDirect": "passed",
     "testDocker": "passed",
     "testDataloader": "passed",
-    "buildArtifacts": "passed"
+    "buildArtifacts": "passed",
+    "dataloaderExec": "passed"
   },
   "tests": {
       "unit": { "expected": 0, "ran": 0, "status": "skipped" },
