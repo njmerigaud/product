@@ -8,7 +8,7 @@ parentType: suite
 code: workflowexecutions
 status: verified
 vendorCode: google
-description: Workflow Executions
+description: Part of Workflows. API that runs workflows and follows each run.
 suiteCode: gcp
 logo: https://cdn.auditmation.io/logos/google-gcp-workflowexecutions.svg
 url: https://cloud.google.com/workflows
