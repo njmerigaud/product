@@ -8,7 +8,7 @@ parentType: suite
 code: rediscache
 status: verified
 vendorCode: microsoft
-description: RedisCache
+description: Closed to new customers, replaced by Azure Managed Redis. Retirement dates are March 2027 (Enterprise tiers) and September 30, 2028 (other tiers). Managed in-memory data store.
 suiteCode: azure
 logo: https://cdn.auditmation.io/logos/microsoft-azure-rediscache.svg
 url: https://docs.microsoft.com/en-us/azure/azure-cache-for-redis/
