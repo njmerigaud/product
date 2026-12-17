@@ -8,10 +8,10 @@ parentType: suite
 code: iotthingsgraph
 status: verified
 vendorCode: amazon
-description: AWS IoT Things Graph
+description: Discontinued on November 9, 2022. Built IoT applications by connecting devices and web services visually.
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-iotthingsgraph.svg
-url: https://docs.aws.amazon.com/thingsgraph/latest/APIReference/Welcome.html
+url: https://docs.aws.amazon.com/general/latest/gr/full_shutdown_services.html
 tags: []
 suiteId: bfa91d14-4436-5d41-815f-da7faa67ea6a
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095
