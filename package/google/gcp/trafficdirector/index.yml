@@ -8,7 +8,7 @@ parentType: suite
 code: trafficdirector
 status: verified
 vendorCode: google
-description: Traffic Director Service
+description: Now called Cloud Service Mesh. Manages, monitors and protects the traffic between services.
 aliases: []
 suiteCode: gcp
 logo: https://cdn.auditmation.io/logos/google-gcp-trafficdirector.svg
