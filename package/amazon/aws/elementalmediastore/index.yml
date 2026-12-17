@@ -8,11 +8,11 @@ parentType: suite
 code: elementalmediastore
 status: verified
 vendorCode: amazon
-description: AWS Elemental MediaStore
+description: Discontinued in November 2025. Storage for live streaming video.
 aliases: []
 suiteCode: aws
 logo: https://cdn.auditmation.io/logos/amazon-aws-elementalmediastore.svg
-url: https://docs.aws.amazon.com/mediastore/latest/apireference/Welcome.html
+url: https://aws.amazon.com/blogs/media/support-for-aws-elemental-mediastore-ending-soon/
 tags: []
 suiteId: bfa91d14-4436-5d41-815f-da7faa67ea6a
 vendorId: 9b45d05a-b570-5007-8e0c-8ebac2ea4095
